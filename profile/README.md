@@ -3,11 +3,9 @@
 **Keeping secrets is our Bao-nus.** OpenBao secrets-engine plugins and their
 project guidance.
 
-<p align="center">
-  <a href="https://docs.jacobpevans.com"><img src="https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square" alt="Documentation" /></a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square" alt="Apache-2.0" /></a>
-  <a href="https://www.conventionalcommits.org"><img src="https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square" alt="Conventional Commits" /></a>
-</p>
+[![Documentation](https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square)](https://docs.jacobpevans.com)
+[![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
+[![Conventional Commits](https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square)](https://www.conventionalcommits.org)
 
 ## What lives here
 
@@ -27,16 +25,13 @@ off.)
 
 ### cloud
 
-| Repository | Description |
-| --- | --- |
-| [openbao-plugin-secrets-openrouter](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-openrouter) | An OpenBao plugin for managing OpenRouter credentials. |
+- [openbao-plugin-secrets-openrouter](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-openrouter): An OpenBao plugin for managing
+  OpenRouter credentials.
 
 ### profile
 
-| Repository | Description |
-| --- | --- |
-| [.agents](https://github.com/jpe-openbao-plugin-secrets/.agents) | Shared agent skills and reusable guidance for secrets-management projects. |
-| [.github](https://github.com/jpe-openbao-plugin-secrets/.github) | Organization profile and community defaults for secrets management integrations. |
+- [.agents](https://github.com/jpe-openbao-plugin-secrets/.agents): Shared agent skills and reusable guidance for secrets-management projects.
+- [.github](https://github.com/jpe-openbao-plugin-secrets/.github): Organization profile and community defaults for secrets management integrations.
 
 ## Archived repositories (0)
 
