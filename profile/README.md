@@ -21,21 +21,30 @@ description and topics, so it never goes stale. (It also never takes a day
 off.)
 
 <!-- org-index:start -->
+
 ## Repositories
+
+### Other
+
+- [openbao-plugin-secrets-backblaze](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-backblaze): OpenBao secrets engine that issues
+  short-lived Backblaze B2 application keys (topics: backblaze, openbao, openbao-plugin, secrets-engine)
+- [openbao-plugin-secrets-proxmox](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-proxmox): —
 
 ### cloud
 
 - [openbao-plugin-secrets-openrouter](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-openrouter): An OpenBao plugin for managing
-  OpenRouter credentials.
+  OpenRouter credentials. (topics: openbao, openbao-plugin, openrouter, secrets-management, vault-plugin)
 
 ### profile
 
-- [.agents](https://github.com/jpe-openbao-plugin-secrets/.agents): Shared agent skills and reusable guidance for secrets-management projects.
-- [.github](https://github.com/jpe-openbao-plugin-secrets/.github): Organization profile and community defaults for secrets management integrations.
+- [.agents](https://github.com/jpe-openbao-plugin-secrets/.agents): Shared agent skills and reusable guidance for secrets-management projects. (topics:
+  agent-skills, ai-agents, automation, openbao, secrets-management)
+- [.github](https://github.com/jpe-openbao-plugin-secrets/.github): Organization profile and community defaults for secrets management integrations. (topics:
+  community-health-files, github, openbao, organization-defaults, secrets-management)
 
 ## Archived repositories (0)
 
-_No archived repositories._
+No archived repositories.
 
 <!-- org-index:end -->
 

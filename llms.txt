@@ -1,0 +1,11 @@
+# jpe-openbao-plugin-secrets
+
+Repository index for the jpe-openbao-plugin-secrets GitHub organization.
+
+## Repositories
+
+- [openbao-plugin-secrets-openrouter](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-openrouter): An OpenBao plugin for managing OpenRouter credentials.
+- [openbao-plugin-secrets-backblaze](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-backblaze): OpenBao secrets engine that issues short-lived Backblaze B2 application keys
+- [openbao-plugin-secrets-proxmox](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-proxmox): 
+- [.agents](https://github.com/jpe-openbao-plugin-secrets/.agents): Shared agent skills and reusable guidance for secrets-management projects.
+- [.github](https://github.com/jpe-openbao-plugin-secrets/.github): Organization profile and community defaults for secrets management integrations.
