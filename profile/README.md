@@ -22,25 +22,43 @@ off.)
 
 <!-- org-index:start -->
 
+## Groups
+
+Every repository, state, deployment, secret, dashboard, alert and page belongs to exactly one of these groups.
+The list has [one source](https://github.com/jpe-ansible/homelab-contracts/blob/v5/schemas/groups-v1.json).
+
+| Group | What belongs to it | Here |
+| --- | --- | --- |
+| [Proxmox](https://github.com/topics/group-proxmox) | Proxmox nodes, their hardware, guest images and templates, and remote consoles | 0 |
+| [Networking](https://github.com/topics/group-networking) | Switches, access points, routing, name service, web entrances and mail relay | 0 |
+| [Security](https://github.com/topics/group-security) | The secret store, sign-in, certificates, and who may read or change what | 0 |
+| [Database](https://github.com/topics/group-database) | Shared database clusters, key-value stores and vector stores | 0 |
+| [Storage](https://github.com/topics/group-storage) | Pools and drives, object storage, backup servers and archives | 0 |
+| [CI/CD](https://github.com/topics/group-cicd) | GitHub settings, shared workflows, runners, deployment tools, registries and caches | 0 |
+| [Observability](https://github.com/topics/group-observability) | Logs, metrics, traces, alerts, status pages and dashboards | 0 |
+| [Productivity](https://github.com/topics/group-productivity) | Apps that track work, incidents and things, home pages and notifications | 0 |
+| [LLM](https://github.com/topics/group-llm) | What runs a language model or leads to one: serving, router, gateways, chat, evals | 0 |
+| [Hermes](https://github.com/topics/group-hermes) | Hermes agents, their web page and their memory | 0 |
+| [Agents](https://github.com/topics/group-agents) | Coding agents, their sandboxes, instructions, skills and plugins | 0 |
+| [Automation](https://github.com/topics/group-automation) | Workflow builders such as n8n, and what reads documents and web pages for them | 0 |
+| [Media](https://github.com/topics/group-media) | Film, music, books and photos | 0 |
+| [Smart home](https://github.com/topics/group-smarthome) | Home automation, voice, lights and printing | 0 |
+| [Business](https://github.com/topics/group-business) | Apps that run a business, such as customer records and trading | 0 |
+| [Workstation](https://github.com/topics/group-workstation) | Macs, Windows desktops and their Nix configuration | 0 |
+
 ## Repositories
 
 ### Other
 
-- [openbao-plugin-secrets-backblaze](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-backblaze): OpenBao secrets engine that issues
-  short-lived Backblaze B2 application keys (topics: backblaze, openbao, openbao-plugin, secrets-engine)
-- [openbao-plugin-secrets-proxmox](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-proxmox): —
-
-### cloud
-
-- [openbao-plugin-secrets-openrouter](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-openrouter): An OpenBao plugin for managing
-  OpenRouter credentials. (topics: openbao, openbao-plugin, openrouter, secrets-management, vault-plugin)
-
-### profile
-
 - [.agents](https://github.com/jpe-openbao-plugin-secrets/.agents): Shared agent skills and reusable guidance for secrets-management projects. (topics:
-  agent-skills, ai-agents, automation, openbao, secrets-management)
+  agent-skills, agents, ai-agents, automation, openbao, secrets-management)
 - [.github](https://github.com/jpe-openbao-plugin-secrets/.github): Organization profile and community defaults for secrets management integrations. (topics:
   community-health-files, github, openbao, organization-defaults, secrets-management)
+- [openbao-plugin-secrets-backblaze](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-backblaze): OpenBao secrets engine that issues
+  short-lived Backblaze B2 application keys (topics: backblaze, openbao, openbao-plugin, secrets-engine, secrets-management, security)
+- [openbao-plugin-secrets-openrouter](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-openrouter): An OpenBao plugin for managing
+  OpenRouter credentials. (topics: openbao, openbao-plugin, openrouter, secrets-management, security, vault-plugin)
+- [openbao-plugin-secrets-proxmox](https://github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-proxmox): — (topics: secrets-management, security)
 
 ## Archived repositories (0)
 
